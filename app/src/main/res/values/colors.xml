@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clock_bg">#000000</color>
+    <color name="clock_time_main">#E0F7FA</color>
+    <color name="clock_time_sub">#80DEEA</color>
+    <color name="clock_dot_active">#00E5FF</color>
+    <color name="clock_dot_guide">#3300E5FF</color>
+</resources>
